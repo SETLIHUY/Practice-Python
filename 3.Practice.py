@@ -63,7 +63,7 @@ while (status == "Invalid"):
     else:
         status = "Valid"    
         break # Exit the while loop if username is valid
-print("="*48 + "\n")
+    print("="*48 + "\n")
 
 
 # 8.Display validation result
